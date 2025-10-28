@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://o18dhot3fqkb"]
+
+[ext_resource type="PackedScene" uid="uid://ddodb2o3uvyxv" path="res://scence/background.tscn" id="1_7essg"]
+[ext_resource type="PackedScene" uid="uid://bhsjax13dmf1d" path="res://scence/player.tscn" id="1_tt04m"]
+[ext_resource type="PackedScene" uid="uid://cuf4n373rbfg7" path="res://scence/world.tscn" id="2_7538n"]
+[ext_resource type="PackedScene" uid="uid://vxqrnggvkg0q" path="res://scence/platform.tscn" id="4_pqvm3"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_7essg")]
+position = Vector2(-3, 2)
+
+[node name="Player" parent="." instance=ExtResource("1_tt04m")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2, 2)
+
+[node name="world" parent="." instance=ExtResource("2_7538n")]
+
+[node name="Platform" parent="." instance=ExtResource("4_pqvm3")]
+position = Vector2(14, -93)

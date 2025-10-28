@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://ddodb2o3uvyxv"]
+
+[ext_resource type="Script" uid="uid://dy0obwgmb2mks" path="res://script/background_grid.gd" id="1_d1uc6"]
+
+[node name="Background" type="Node2D"]
+
+[node name="BackgroundColor" type="ColorRect" parent="."]
+offset_left = -461.0
+offset_top = -242.0
+offset_right = 468.77777
+offset_bottom = 281.0
+color = Color(0.14117648, 0.33333334, 0.5411765, 1)
+
+[node name="BackgroundGrid" type="Node2D" parent="."]
+position = Vector2(-461, -242)
+script = ExtResource("1_d1uc6")

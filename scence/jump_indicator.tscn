@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://ct7q4m47m0vbp"]
+
+[sub_resource type="Gradient" id="Gradient_h10no"]
+offsets = PackedFloat32Array(0.42666668, 0.8066667, 1)
+colors = PackedColorArray(1, 1, 1, 0.83137256, 1, 1, 1, 1, 1, 1, 1, 0.015686275)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u2rhm"]
+gradient = SubResource("Gradient_h10no")
+width = 5
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_4dows"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_qeh3p"]
+gradient = SubResource("Gradient_4dows")
+width = 16
+height = 1
+
+[node name="JumpIdicator" type="Node2D"]
+
+[node name="Idicator01" type="Sprite2D" parent="."]
+self_modulate = Color(0.6387527, 0.75818515, 1, 1)
+texture = SubResource("GradientTexture2D_u2rhm")
+
+[node name="Idicator02" type="Sprite2D" parent="."]
+self_modulate = Color(1, 1, 1, 0.88235295)
+texture = SubResource("GradientTexture2D_qeh3p")
